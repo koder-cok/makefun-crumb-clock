@@ -1,4 +1,4 @@
-// Crumb & Clock entry build
+// Crumb & Clock entry build (bakery spot-the-difference)
 // Hand-in program: copies game/ and screenshots/ to the output directory and
 // writes the dossier the gate rebuilds byte for byte.
 import { cpSync, mkdirSync, writeFileSync } from 'node:fs';
